@@ -3,12 +3,6 @@
   "version": "2.0.0",
   "manifest_version": 3,
   "description": "Obtain a Google WiFi (OnHub) API refresh token with ease.",
-  "browser_specific_settings": {
-    "gecko": {
-      "id": "onhubauthhelper@proxy-alt",
-      "strict_min_version": "128.0"
-    }
-  },
   "permissions": [
     "cookies",
     "tabs"

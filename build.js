@@ -2,6 +2,8 @@ import * as esbuild from 'esbuild';
 import { mkdirSync, copyFileSync } from 'fs';
 
 const dev = process.argv.includes('--dev');
+// Use manifest.firefox.json when building for Firefox: node build.js --firefox
+const firefox = process.argv.includes('--firefox');
 
 mkdirSync('dist/content', { recursive: true });
 
@@ -52,4 +54,7 @@ await Promise.all([
   }),
 ]);
 
-console.log('Build complete → dist/');
+const manifestSrc = firefox ? 'manifest.firefox.json' : 'manifest.json';
+copyFileSync(manifestSrc, 'dist/manifest.json');
+
+console.log(`Build complete → dist/  (${firefox ? 'Firefox' : 'Chrome/Edge'})`);

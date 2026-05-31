@@ -10,7 +10,9 @@
   },
   "scripts": {
     "build": "node build.js",
+    "build:firefox": "node build.js --firefox",
     "dev": "node build.js --dev",
+    "dev:firefox": "node build.js --dev --firefox",
     "start": "node cli.js"
   },
   "devDependencies": {
