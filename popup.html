@@ -1,25 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" charset="UTF-8">
-    <title>OnHubAuthHelper</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OnHubAuthHelper</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; width: 300px; }
+    h2  { margin-bottom: 16px; }
+    button { margin-top: 8px; cursor: pointer; }
+    hr  { margin: 12px 0; }
+    p   { margin: 4px 0; font-size: 0.85em; }
+  </style>
 </head>
-
 <body>
-    <h2 style="margin-bottom: 20px">OnHub Authorization Helper</h2>
-    <div style="width:300px;height:100px">
-        <button style="margin-top: 8px" id="openlogin">Open Consent Page</button>
-        <hr>
-        <p>Written by <a target="_blank" href="https://www.angelod.com">Angelo DeLuca</a></p>
-        <p style="margin-bottom: 8px">
-            <a target="_blank" href="https://github.com/AngeloD2022/onhubauthhelper">Extension Source Code</a>
-        </p>
-    </div>
-    <script src="js/jquery.min.js"></script>
-    <script src="js/tokenPage.js"></script>
-    <script src="popup.js"></script>
+  <h2>OnHub Authorization Helper</h2>
+  <button id="openlogin">Open Consent Page</button>
+  <hr>
+  <p>Written by <a target="_blank" href="https://www.angelod.com">Angelo DeLuca</a></p>
+  <p><a target="_blank" href="https://github.com/proxy-alt/onhubauthhelper">Extension Source Code</a></p>
+  <script type="module" src="dist/popup.js"></script>
 </body>
-
 </html>

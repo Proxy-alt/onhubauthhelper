@@ -1,0 +1,24 @@
+{
+  "name": "onhubauthhelper",
+  "version": "2.0.0",
+  "description": "Browser extension and Node.js library to obtain a Google WiFi (OnHub) API refresh token.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./constants": "./src/lib/constants.js",
+    "./tokenExchange": "./src/lib/tokenExchange.js"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --dev",
+    "start": "node cli.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["google-wifi", "onhub", "oauth2", "browser-extension"],
+  "license": "MIT"
+}
